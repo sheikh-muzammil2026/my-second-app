@@ -1,0 +1,54 @@
+.card {
+  padding: 10px;
+  margin: 10px;
+  box-shadow: 3px 3px 3px 3px gray;
+  border: 1px solid gray;
+  text-align: center;
+}
+
+.countries{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+ .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  height: 2rem;
+  min-height: 2rem;
+  padding: 0 1rem;
+  max-width: 125px;
+  margin: 8px;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  text-decoration: none;
+
+  background-color: #570df8;
+  color: white;
+
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4506cb;
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.country {
+  background-color: chocolate;
+  color:white;
+  
+}
