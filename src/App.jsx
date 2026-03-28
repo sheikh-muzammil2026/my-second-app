@@ -31,7 +31,7 @@ function App() {
 
      <Suspense fallback={<p>Naidr loading...</p>}>
     {/* <Countries countriesData={countriesData}></Countries> */}
-    <Countries countriesPromises={countriesPromises}></Countries>
+    <Countries  countriesPromises={countriesPromises}></Countries>
     </Suspense>
 
     </>

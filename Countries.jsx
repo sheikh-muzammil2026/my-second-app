@@ -17,7 +17,7 @@ const Countries = ({countriesPromises}) => {
 //  console.log(visitedCountries);
     
     return (
-        <div>
+        <div className='container'>
             <h1>Muzammil on the Go</h1>
             <h3>Total visited: {visitedCountries.length} countries</h3>
           <ol>
